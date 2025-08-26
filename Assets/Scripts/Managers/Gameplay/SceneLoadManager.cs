@@ -1,7 +1,7 @@
 using UnityEngine;
 namespace Managers.Gameplay
 {
-    public class SceneManager : MonoBehaviour
+    public class SceneLoadManager : MonoBehaviour
     {
         // Start is called once before the first execution of Update after the MonoBehaviour is created
         void Start()
